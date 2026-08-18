@@ -1,0 +1,23 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: black;
+    color: whitesmoke
+    
+}
+
+h1 {
+    color: gold;
+    font-size: 48px;
+}
+
+h2 {
+    color:orange
+    font-size: 28px;
+    padding-top: 50px;
+}
+
+h3
